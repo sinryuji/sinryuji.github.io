@@ -125,6 +125,7 @@ _보충 그림(출처 미확인). 같은 구를 점군, 메시, 복셀로 표현
 | Object Detection | 점군 분리 및 형상 분석 | 기존 모델과 형상 비교 | 격자 기반 특징 분석 |
 | Manipulation | 물체 위치 추정 | 파지 지점 및 자세 계산 | 충돌 검사 |
 | 대표 기술 | RANSAC, DBSCAN | CAD Matching, ICP 기반 정합 | OctoMap, VoxelNet |
+
 - 파지를 한다고 무조건 mesh를 쓰는건 아님. 간단한 물체는 point cloud로 가능. 머그컵, 가위 같이 정밀한 조작이 필요한 경우 mesh가 필요.
 
 ![물체의 형상, 관절 구조, 물리적 특성에 따라 달라지는 조작 방식](/assets/img/posts/ai/embodied_ai/paper/2026-12-31-Embodied-AI-survey/image%203.png)
@@ -323,6 +324,7 @@ _원문 그림 7. 언어 모델이 세운 과제 계획의 평가 기준인 구�
 | TEACh **[[268](https://app.notion.com/p/Embodied-AI-A-Survey-on-the-Evolution-from-Perceptive-to-Behavioral-Intelligence-4409eeaebdd880bb87fcf657e55eb685?pvs=21)]** | VLN | AI2-THOR | TEACh | 109 | SR, GC, PWM |
 | MT-EQA **[[261](https://app.notion.com/p/Embodied-AI-A-Survey-on-the-Evolution-from-Perceptive-to-Behavioral-Intelligence-4409eeaebdd880bb87fcf657e55eb685?pvs=21)]** | EQA | House3D **[[269](https://app.notion.com/p/Embodied-AI-A-Survey-on-the-Evolution-from-Perceptive-to-Behavioral-Intelligence-4409eeaebdd880bb87fcf657e55eb685?pvs=21)]** | SUNCG **[[269](https://app.notion.com/p/Embodied-AI-A-Survey-on-the-Evolution-from-Perceptive-to-Behavioral-Intelligence-4409eeaebdd880bb87fcf657e55eb685?pvs=21)]** | 588 | 정확도 |
 | OpenEQA **[[270](https://app.notion.com/p/Embodied-AI-A-Survey-on-the-Evolution-from-Perceptive-to-Behavioral-Intelligence-4409eeaebdd880bb87fcf657e55eb685?pvs=21)]** | EQA | Habitat | ScanNet **[[271](https://app.notion.com/p/Embodied-AI-A-Survey-on-the-Evolution-from-Perceptive-to-Behavioral-Intelligence-4409eeaebdd880bb87fcf657e55eb685?pvs=21)]**, HM3D **[[272](https://app.notion.com/p/Embodied-AI-A-Survey-on-the-Evolution-from-Perceptive-to-Behavioral-Intelligence-4409eeaebdd880bb87fcf657e55eb685?pvs=21)]** | 187 | LLM-Match, 효율성 |
+
 - LLM-Match는 대규모 언어 모델(large language model, LLM)이 답변을 1~5점으로 평가한 점수이다.
 - GC는 달성한 목표 조건으로 가중한 성공률, NE는 에이전트의 최종 위치와 목표 위치 사이의 거리인 내비게이션 오차(navigation error),
 - PWM은 경로 가중 지표(path weighted metrics),
